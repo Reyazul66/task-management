@@ -1,12 +1,15 @@
 from django.shortcuts import render
 from django.http import HttpResponse
+from tasks.forms import TaskForm
 
 
-def home(request):
-    return HttpResponse("Welcome to the tasks management system")
+def manager_dashboard(request):
+    return render(request, "dashboard/manager-dashboard.html")
 
-def contact(request):
-    return HttpResponse("This is contact page")
+def user_dashboard(request):
+    return render(request, "dashboard/user-dashboard.html")
 
-def show_task(request):
-    return HttpResponse("This is task page")
+def create_task(request):
+    form = TaskForm()
+    context = {"form": form}
+    return render(request,"task_form.html",context)
