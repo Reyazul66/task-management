@@ -1,12 +1,11 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: [
-    "./templates/**/*.html",   // templates at the root level
-    "./**/templates/**/*.html"  //templates inside apps
+    "./templates/**/*.html", // Templates at the project level
+    "./**/templates/**/*.html", // Templates inside apps
   ],
   theme: {
     extend: {},
   },
   plugins: [],
-}
-
+};
